@@ -1,0 +1,18 @@
+[
+  {
+    "file": "01-cover.png",
+    "query": "?shot=cover&seed=21"
+  },
+  {
+    "file": "02-encounter.png",
+    "query": "?shot=encounter&seed=21"
+  },
+  {
+    "file": "03-return.png",
+    "query": "?shot=return&seed=21"
+  },
+  {
+    "file": "04-end.png",
+    "query": "?shot=end&seed=21"
+  }
+]
